@@ -2,6 +2,7 @@ const ENTRIES = window.ENTRIES || [];
 
 const AREAS = [
   ["perception","Perception"], ["attention","Attention"], ["memory","Memory"],
+  ["language","Language"], ["problem","Problem solving & reasoning"],
   ["jdm","Judgment & decision making"], ["social","Social cognition"], ["meta","Metacognition & myths"]
 ];
 
