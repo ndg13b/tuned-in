@@ -175,7 +175,7 @@ function cardHTML(e){
       ${!open && e.prompt ? `<p class="prompt">${esc(e.prompt)}</p>` : ""}
       ${!open ? `<div class="reveal-wrap"><button class="reveal" data-open="${id}">${label}</button></div>` : ""}
       <div class="hidden-panel"><div>
-        <p class="divider">${n === 1 ? "What is going on" : n + " concepts at work here"}</p>
+        <p class="divider" tabindex="-1">${n === 1 ? "What is going on" : n + " concepts at work here"}</p>
         ${conceptsHTML(e)}
       </div></div>
       <div class="foot"><p class="tags">${e.tags.map(t => `<span class="tag">${esc(t)}</span>`).join("")}</p></div>
@@ -211,16 +211,22 @@ document.addEventListener("click", async ev => {
   const play = ev.target.closest(".facade");
   if(play){
     const s = parseInt(play.dataset.start,10) || 0;
-    play.closest(".stage").innerHTML =
+    const stage = play.closest(".stage");
+    stage.innerHTML =
       `<iframe src="https://www.youtube-nocookie.com/embed/${play.dataset.vid}?autoplay=1&rel=0${s > 0 ? "&start=" + s : ""}"
         title="Embedded clip" allow="accelerometer;autoplay;encrypted-media;picture-in-picture"
         referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>`;
+    /* The button that had focus is gone. Without this a keyboard user is sent
+       back to the top of the page. The same applies to the reveal below. */
+    stage.firstElementChild.focus({preventScroll:true});
     return;
   }
   const rev = ev.target.closest(".reveal");
   if(rev){
-    document.getElementById(rev.dataset.open).dataset.open = "true";
+    const card = document.getElementById(rev.dataset.open);
+    card.dataset.open = "true";
     rev.closest(".reveal-wrap").remove();
+    card.querySelector(".divider").focus({preventScroll:true});
     return;
   }
   const cp = ev.target.closest("[data-copy]");

@@ -43,7 +43,9 @@
   .tab:hover{color:var(--ink);border-color:var(--rule)}
   .tab[aria-current="true"]{background:var(--ink);color:var(--surface);border-color:var(--ink)}
 
-  main{padding:1.75rem 0 5rem}
+  /* padding-block, and main.wrap rather than main: .wrap sets its own padding
+     and a class outranks an element, so the plain rule never applied. */
+  main.wrap{padding-block:1.75rem 5rem}
   .view[hidden]{display:none}
   h2.sec{font-family:var(--display);font-weight:600;font-size:1.5rem;letter-spacing:-.015em;margin:0 0 .3rem}
   .sec-note{color:var(--ink-soft);margin:0 0 1.5rem;max-width:44rem;font-size:.94rem}
@@ -58,7 +60,7 @@
   .chip[aria-pressed="true"]{background:var(--ink);border-color:var(--ink);color:var(--surface)}
   .count{font-family:var(--mono);font-size:.7rem;color:var(--ink-soft);letter-spacing:.06em;margin:0}
 
-  .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(20.5rem,1fr));gap:1.25rem;align-items:start}
+  .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(20.5rem,100%),1fr));gap:1.25rem;align-items:start}
   .card{background:var(--surface);border:1px solid var(--rule);border-radius:4px;overflow:hidden;
         display:flex;flex-direction:column}
   .card:hover{border-color:var(--ink-soft)}
@@ -151,19 +153,20 @@
   @media (max-width:640px){ .row{grid-template-columns:1fr} }
 
   .form{display:grid;grid-template-columns:1fr 1fr;gap:.9rem;max-width:52rem}
-  .field{display:flex;flex-direction:column;gap:.25rem}
+  .field{display:flex;flex-direction:column;gap:.25rem;min-width:0}
   .field.wide{grid-column:1/-1}
   label{font-family:var(--mono);font-size:.64rem;letter-spacing:.1em;text-transform:uppercase;color:var(--ink-soft)}
   input,select,textarea{font-family:var(--body);font-size:.92rem;padding:.5rem .65rem;border:1px solid var(--rule);
     border-radius:3px;background:var(--surface);color:var(--ink)}
   textarea{resize:vertical;min-height:4.2rem}
-  @media (max-width:640px){ .form{grid-template-columns:1fr} }
+  input,select,textarea{max-width:100%}
+  @media (max-width:640px){ .form{grid-template-columns:minmax(0,1fr)} }
   #cblocks{grid-column:1/-1;display:flex;flex-direction:column;gap:.9rem}
   fieldset.cblock{border:1px solid var(--rule);border-radius:3px;padding:.85rem;margin:0;
                   display:grid;grid-template-columns:1fr 1fr;gap:.9rem;background:var(--surface-2)}
   fieldset.cblock legend{font-family:var(--mono);font-size:.62rem;letter-spacing:.1em;text-transform:uppercase;color:var(--ink-soft);padding:0 .3rem}
   fieldset.cblock .full{grid-column:1/-1}
-  @media (max-width:640px){ fieldset.cblock{grid-template-columns:1fr} }
+  @media (max-width:640px){ fieldset.cblock{grid-template-columns:minmax(0,1fr);min-width:0} }
   .row-btns{grid-column:1/-1;display:flex;gap:.5rem;flex-wrap:wrap}
   .allow{font-size:.85rem;color:var(--ink-soft);margin:.3rem 0 1.4rem;max-width:52rem}
   .allow code{font-family:var(--mono);font-size:.76rem;background:var(--surface);padding:.1rem .3rem;border-radius:2px}
@@ -171,7 +174,7 @@
   .msg.bad{color:var(--rose)} .msg.ok{color:var(--blue)}
   pre.out{background:var(--slate);color:#DDE0EA;font-family:var(--mono);font-size:.74rem;line-height:1.6;
           padding:1rem;border-radius:4px;overflow:auto;max-width:52rem;margin:1rem 0 .7rem}
-  footer{border-top:1px solid var(--rule);padding:1.6rem 0 3rem;color:var(--ink-soft);font-size:.83rem}
+  footer.wrap{border-top:1px solid var(--rule);padding-block:1.6rem 3rem;color:var(--ink-soft);font-size:.83rem}
   footer p{max-width:52rem}
 
   @media (prefers-reduced-motion:reduce){ .hidden-panel{transition:none} }
