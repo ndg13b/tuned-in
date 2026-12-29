@@ -77,8 +77,8 @@ window.ENTRIES = [
   concepts:[
     {name:"Perceptual ambiguity", area:"perception", verdict:"accurate",
      explanation:"The recording came from a dictionary site, where it was a reading of the word laurel, so there is a fact about what was said. What there is no fact about is what you hear. The acoustic energy genuinely supports both readings, and which one reaches you depends on how much high-frequency information your ears and your speakers pass along."},
-    {name:"Top-down expectation", area:"perception", verdict:"accurate",
-     explanation:"Show someone the written word and their hearing often flips to match. Perception uses prior expectation to resolve ambiguity, so what you expect becomes part of what you sense rather than what you conclude afterwards."}
+    {name:"Top-down processing", area:"perception", verdict:"accurate",
+     explanation:"Top-down processing is when what you already know or expect shapes what you perceive; bottom-up processing is the part driven by the signal itself. Show someone the written word and their hearing often flips to match. The sound has not changed, only the expectation, so what you expect becomes part of what you sense rather than what you conclude afterwards."}
   ],
   tags:["viral","audio","expectation"]
 },
@@ -127,8 +127,8 @@ window.ENTRIES = [
   concepts:[
     {name:"Memory as a recording", area:"memory", verdict:"myth",
      explanation:"Nothing is stored and replayed. Each recollection is rebuilt from the gist plus what you would expect, which is why the rebuilt version can be wrong in ways that feel seamless. Adding Luke makes the line make sense on its own, so it gets inserted on the way out."},
-    {name:"Schema-driven intrusion", area:"memory", verdict:"accurate",
-     explanation:"The same thing happens to images. The Monopoly man has never worn a monocle, but one fits the top-hat-and-cane pattern so neatly that it grows into the memory of a picture most people have seen hundreds of times. Whatever fits gets filled in silently, and the filling feels identical to the remembering."},
+    {name:"Schemas and reconstructive memory", area:"memory", verdict:"accurate",
+     explanation:"A schema is your general knowledge of how a kind of thing usually goes, and memory uses it to fill gaps. The same thing seems to happen to images. Many people remember the Monopoly man with a monocle he does not wear, and the usual explanation is that one fits the top-hat-and-cane pattern so neatly. Schemas do not account for every shared false memory of this kind, but where they do the filling is silent, and it feels identical to remembering."},
     {name:"Confidence and accuracy come apart", area:"meta", verdict:"accurate",
      explanation:"People who misremember the line are usually just as sure as people who have it right. Feeling certain is not nothing — under good conditions confidence does track accuracy — but it is a much weaker guide than it feels like from the inside, and rehearsing a memory raises the confidence without touching whether it is correct."}
   ],
@@ -161,6 +161,32 @@ window.ENTRIES = [
   tags:["funny","film","common error"]
 },
 {
+  source:{title:"The Two Ronnies", kind:"Television sketch comedy, BBC", detail:"The hardware shop sketch, usually known as Four Candles"},
+  media:{kind:"youtube", videoId:"CNTM9iM1eVw", start:0}, module:"Language",
+  surface:"A man walks into a hardware shop with a list and asks for four candles. The shopkeeper puts four candles on the counter. That is not what he asked for. Nearly every item after that goes the same way, and the shopkeeper's patience goes with it.",
+  prompt:"Neither man says anything wrong. So whose mistake is it?",
+  concepts:[
+    {name:"Speech segmentation", area:"language", verdict:"accurate",
+     explanation:"Speech segmentation is how a listener splits a continuous run of sound into separate words. The gaps you hear between words are mostly not there in the sound; you put them in, using what you know about the language and the situation. Drop the h from fork handles and it comes out almost exactly like four candles, so the same sounds can be cut in two places. In a shop that sells candles, the shopkeeper's cut is perfectly sensible."},
+    {name:"Lexical ambiguity", area:"language", verdict:"accurate",
+     explanation:"Lexical ambiguity is when one word, or one spoken sound, has more than one meaning. Ask for plugs and you might want the bath kind or the electrical kind; ask for hose and you might be heard asking for hoes. This happens constantly in ordinary talk, and context usually settles it so quickly that you never notice there was a choice. The sketch works by taking away just enough context for the choice to show."}
+  ],
+  tags:["funny","sketch","wordplay"]
+},
+{
+  source:{title:"Taskmaster", kind:"Television comedy game show", detail:"Series 2, episode 1: three exercise balls, a yoga mat and a hill"},
+  media:{kind:"youtube", videoId:"gznDGyNiDlg", start:0}, module:"Problem solving & reasoning", watchFirst:true,
+  surface:"Five contestants are each handed the same written task: place three large exercise balls on the yoga mat on top of that hill. The fastest wins. The balls are round and the hill is steep.",
+  prompt:"Before you press play, decide how you would do it. Then read the task again, slowly.",
+  concepts:[
+    {name:"Problem representation", area:"problem", verdict:"accurate",
+     explanation:"A problem representation is the picture you build in your head of what the goal is, what you have to work with and what the rules are. Joe Wilkinson and Jon Richardson pictured a problem about getting balls up a hill, and then worked very hard on it. Richard Osman fetched the mat down and put the balls on it at the bottom. Changing the picture like this is called restructuring, and it is central to accounts of insight, though researchers still argue over whether insight is a special kind of thinking or ordinary thinking that ends abruptly."},
+    {name:"Syntactic ambiguity", area:"language", verdict:"accurate",
+     explanation:"Syntactic ambiguity is when the same words can be put together into more than one sentence structure, each with its own meaning. 'On top of that hill' might say where the balls have to end up, or it might only say which mat is meant. Readers tend to settle on one structure without noticing the other, which is how a single phrase can send people up a hill."}
+  ],
+  tags:["funny","game show","competition"]
+},
+{
   source:{title:"Monty Python and the Holy Grail", kind:"Film, 1975", detail:"The village witch trial"},
   media:{kind:"youtube", videoId:"rf71YotfykQ", start:0}, module:"Judgment & decision making",
   surface:"A village has decided a woman is a witch and would like her burned. A knight offers to settle the matter properly, and leads them through a chain of questions about wood, ducks and weight. The crowd follows every step with enthusiasm and arrives, delighted, at the conclusion it wanted before he started.",
@@ -168,8 +194,8 @@ window.ENTRIES = [
   concepts:[
     {name:"Motivated reasoning", area:"jdm", verdict:"accurate",
      explanation:"The verdict was fixed before the argument began, and everything between is decoration. The villagers are not reasoning badly by accident; they are working backwards from a conclusion they already hold. Notice how eagerly they accept each premise that moves them toward the fire, and imagine how fast one that didn't would be rejected."},
-    {name:"The form of an argument versus its content", area:"jdm", verdict:"accurate",
-     explanation:"Every step has the shape of logic — a question, an answer, a deduction — and the shape does all the persuading. Wood floats, ducks float, so anything weighing the same as a duck is wood, and wood burns. Written flatly it is obvious nonsense. Delivered in sequence by a confident man it is close to irresistible, which is the whole problem with judging arguments by how they feel."}
+    {name:"Belief bias", area:"problem", verdict:"accurate",
+     explanation:"Belief bias is judging an argument by whether you already believe its conclusion, rather than by whether the conclusion follows. The crowd believes she is a witch, so an argument that ends there must be a good one. Every step has the shape of logic — a question, an answer, a deduction — and the shape does all the persuading. Wood floats, ducks float, so anything weighing the same as a duck is wood, and wood burns. Written flatly it is obvious nonsense. Delivered in sequence by a confident man, to people who already agree with where it is going, it is close to irresistible."}
   ],
   tags:["funny","film","logic"]
 },
