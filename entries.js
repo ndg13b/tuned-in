@@ -35,9 +35,9 @@ window.ENTRIES = [
   prompt:"Try it with your eyes shut, then open. Which sense is lying, and how would you tell?",
   concepts:[
     {name:"Audiovisual integration in speech", area:"perception", verdict:"accurate",
-     explanation:"Speech perception fuses lip movement with sound. The audio never changes; the mouth does, and your ears report the merged result. Hearing is not a separate channel that happens to sit near your eyes."},
+     explanation:"Audiovisual integration is the combining of what you hear with what you see into a single experience. Here a voice says one syllable while the mouth appears to say another, a demonstration known as the McGurk effect. The audio never changes; the mouth does, and what you hear is the merged result. Not everyone gets it: some people hear the blend almost every time, others rarely or never. For those who do, hearing is plainly not a separate channel that happens to sit near your eyes."},
     {name:"Cognitive impenetrability", area:"perception", verdict:"accurate",
-     explanation:"Knowing exactly how the trick works does not switch it off. Some perceptual processes run below the reach of belief — a much stronger claim than 'illusions are fun', and the best ninety-second demonstration of it available."}
+     explanation:"Cognitive impenetrability is the idea that some perceptual processes are sealed off from what you know and believe. Knowing exactly how this trick works does not switch it off, which is just what the idea predicts, and it is a much stronger claim than 'illusions are fun'. Researchers still argue over how much of perception is sealed off in this way."}
   ],
   tags:["classic","unbreakable","speech"]
 },
@@ -100,9 +100,9 @@ window.ENTRIES = [
   prompt:"At exactly which point did this stop being worth doing?",
   concepts:[
     {name:"Elaborative encoding", area:"memory", verdict:"accurate",
-     explanation:"The opening move is real and it works. An arbitrary label like H5 is nearly impossible to hold, so binding it to something meaningful and vivid — a high five — gives you a retrieval path that a bare code does not have. It is the same machinery behind the memory palace, and it works on anything arbitrary: a locker combination, a shopping list, a new language."},
-    {name:"A cue has to cost less than what it retrieves", area:"memory", verdict:"accurate",
-     explanation:"And here is where the sketch turns into an argument. Every addition makes the cue more distinctive and also more expensive, until you are carrying an elaborate performance in order to retrieve one short fact. A mnemonic is a trade, and past a certain point you have simply exchanged one memory problem for a bigger one."}
+     explanation:"Elaborative encoding is linking something new to things you already know, so that it means something to you. The opening move is real and it works. An arbitrary label like H5 is nearly impossible to hold, so binding it to something meaningful and vivid — a high five — gives you a retrieval path that a bare code does not have. It is the same machinery behind the memory palace, and it works on anything arbitrary: a locker combination, a shopping list, a new language."},
+    {name:"Retrieval cues", area:"memory", verdict:"accurate",
+     explanation:"A retrieval cue is anything that helps bring a stored memory back to mind: a word, a place, a ridiculous phrase. The best ones are distinctive, pointing to one memory rather than many. And here is where the sketch turns into an argument, because a cue also has to cost less than what it retrieves. Every addition makes the cue more distinctive and also more expensive, until you are carrying an elaborate performance in order to retrieve one short fact. A mnemonic is a trade, and past a certain point you have simply exchanged one memory problem for a bigger one."}
   ],
   tags:["funny","sketch","study skills"]
 },
@@ -319,9 +319,9 @@ window.ENTRIES = [
   prompt:"Read one line aloud. How many people think it came from theirs?",
   concepts:[
     {name:"Barnum effect", area:"meta", verdict:"accurate",
-     explanation:"Statements that apply to almost everyone feel personal when you believe they were written for you, because you supply the specifics yourself from memory."},
-    {name:"Confirmation in real time", area:"meta", verdict:"accurate",
-     explanation:"Add a reader watching your reactions and adjusting, and hits get remembered while misses get written off as the reader getting warm. Very hard to distinguish from real insight from the inside, which is the whole point."}
+     explanation:"The Barnum effect is the tendency to accept a vague description, one that would fit almost anybody, as a strikingly accurate account of yourself. It depends on believing the description was written for you. You then supply the specifics yourself, from memory."},
+    {name:"Confirmation bias", area:"meta", verdict:"accurate",
+     explanation:"Confirmation bias is looking for evidence, or interpreting it, in ways that favour what you already believe. Expect a reading to be about you and the lines that fit stand out while the rest slide past. Add a reader who watches your reactions and adjusts, a technique called cold reading, and hits get remembered while misses get written off as the reader getting warm. From the inside that is very hard to tell from real insight, which is the whole point."}
   ],
   tags:["funny","magic","gullibility"]
 },
