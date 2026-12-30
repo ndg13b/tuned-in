@@ -161,6 +161,32 @@ window.ENTRIES = [
   tags:["funny","film","common error"]
 },
 {
+  source:{title:"Seinfeld", kind:"Television comedy, 1995", detail:"The Soup Nazi, series 7: Elaine orders soup"},
+  media:{kind:"youtube", videoId:"ryNxl-lpOME", start:0}, module:"Knowledge",
+  surface:"A soup stand has a strict way of ordering, and the regulars follow it to the letter. Elaine strolls up, leans on the counter, chats to the owner and takes her time choosing. She leaves with no soup and a ban for a year.",
+  prompt:"Write down every step of buying lunch at a counter, in order. Who taught you them?",
+  concepts:[
+    {name:"Scripts", area:"knowledge", verdict:"accurate",
+     explanation:"A script is your stored knowledge of how a familiar kind of event usually goes: who is there, what happens and in what order. The textbook example is a restaurant: go in, order, eat, pay, leave. Because the script does the work you rarely notice you are following one until it fails. Elaine brings the ordinary version, in which a bit of small talk and a moment's dithering are harmless. This counter runs on a much stricter one. She has been warned about that, and goes with the usual one anyway."},
+    {name:"Memory for scripted events", area:"memory", verdict:"accurate",
+     explanation:"Memory for scripted events is shaped by the script as well as by what happened. People who read about a routine activity often think they were told about ordinary steps that were never mentioned, because the script supplies them. Departures from the script that affect what someone is trying to do tend to be remembered better than the routine steps. Describe this scene tomorrow and the ban will be there. Whether anybody was seen paying is a better question."}
+  ],
+  tags:["funny","sitcom","food"]
+},
+{
+  source:{title:"The Late Show with Stephen Colbert", kind:"Television talk show, 2018", detail:"The workout with Ruth Bader Ginsburg, and her ruling on hot dogs"},
+  media:{kind:"youtube", videoId:"0oBodJHX1Vg", start:0}, module:"Knowledge",
+  surface:"A talk show host joins a Supreme Court justice in her eighties for her gym session, and struggles. Along the way he asks her to settle whether a hot dog is a sandwich. She makes him say what a sandwich is first, and then rules on his answer.",
+  prompt:"Define a sandwich so that everything you would call one is in and everything else is out.",
+  concepts:[
+    {name:"Fuzzy category boundaries", area:"knowledge", verdict:"accurate",
+     explanation:"A category has a fuzzy boundary when there is no sharp line between what belongs in it and what does not. The older, classical view said a category works like a definition: a set of features that every member has and nothing else does. That is the approach taken in the gym. Colbert's rule is roughly two pieces of bread with a filling, but a sub roll is not split all the way through and still counts, and once that is allowed the hot dog follows. Many everyday categories resist being pinned down like this. Asked about borderline cases twice, weeks apart, people do not always give the same answer."},
+    {name:"Prototypes", area:"knowledge", verdict:"accurate",
+     explanation:"A prototype is your idea of the most typical member of a category, and prototype theory says you judge other things by how closely they resemble it. People rate a robin as a better example of a bird than a penguin, though both are birds. The hot dog may be the penguin of sandwiches: enough of the right features to argue its way in, not enough to be the first one you think of. Prototypes are not the only account. Exemplar theories say you compare things with particular examples you remember, rather than with one typical case."}
+  ],
+  tags:["funny","talk show","food"]
+},
+{
   source:{title:"The Two Ronnies", kind:"Television sketch comedy, BBC", detail:"The hardware shop sketch, usually known as Four Candles"},
   media:{kind:"youtube", videoId:"CNTM9iM1eVw", start:0}, module:"Language",
   surface:"A man walks into a hardware shop with a list and asks for four candles. The shopkeeper puts four candles on the counter. That is not what he asked for. Nearly every item after that goes the same way, and the shopkeeper's patience goes with it.",
