@@ -175,7 +175,7 @@ window.ENTRIES = [
 },
 {
   source:{title:"The Late Show with Stephen Colbert", kind:"Television talk show, 2018", detail:"The workout with Ruth Bader Ginsburg, and her ruling on hot dogs"},
-  media:{kind:"youtube", videoId:"0oBodJHX1Vg", start:0}, module:"Knowledge",
+  media:{kind:"youtube", videoId:"0oBodJHX1Vg", start:158}, module:"Knowledge",
   surface:"A talk show host joins a Supreme Court justice in her eighties for her gym session, and struggles. Along the way he asks her to settle whether a hot dog is a sandwich. She makes him say what a sandwich is first, and then rules on his answer.",
   prompt:"Define a sandwich so that everything you would call one is in and everything else is out.",
   concepts:[
