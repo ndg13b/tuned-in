@@ -35,7 +35,7 @@ const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const OFFLINE = process.argv.includes("--offline");
 
 /* Must match the values offered in app.js. */
-const AREAS = ["perception", "attention", "memory", "language", "problem", "jdm", "social", "meta"];
+const AREAS = ["perception", "attention", "memory", "knowledge", "language", "problem", "jdm", "social", "meta"];
 const VERDICTS = ["accurate", "overstated", "myth"];
 const KINDS = ["youtube", "image", "audio"];
 
